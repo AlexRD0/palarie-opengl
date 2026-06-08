@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="palarie/palarie.vcxproj" Id="b0f826be-6b95-4673-86e0-00f5abd605bf" />
+</Solution>
